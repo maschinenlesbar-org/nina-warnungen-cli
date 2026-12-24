@@ -144,7 +144,7 @@ narrower options don't make it smaller. A failure is a tool error that says what
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/nina-warnungen-cli/blob/main/LICENSING.md)).
 Data: the BBK's official warnings are amtliche Werke under § 5 Abs. 2 UrhG, free to reuse and
 pass on, also commercially, as long as the source is named and the content is not altered
